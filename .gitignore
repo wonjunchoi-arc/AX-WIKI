@@ -1,0 +1,6 @@
+# Obsidian app-local config — this repo tracks knowledge (raw/meta/ai-practice), not the viewer
+.obsidian/
+*.base
+
+# Claude Code local settings (personal overrides)
+.claude/settings.local.json
