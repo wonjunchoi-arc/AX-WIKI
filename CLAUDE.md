@@ -32,11 +32,17 @@ llm-ax-wiki/                    # vault root = OKF bundle root
 │   └── ...
 ├── gemini-api/                   # Gemini API 운영·용량 계획 위키. OKF 규칙 적용됨
 │   └── ...
-└── llm-judge/                    # LLM Judge(LLM-as-a-Judge) 평가 방법론 위키. OKF 규칙 적용됨
+├── llm-judge/                    # LLM Judge(LLM-as-a-Judge) 평가 방법론 위키. OKF 규칙 적용됨
+│   └── ...
+├── aws-cloudwatch/               # AWS CloudWatch 관찰성(로그 수집·IAM 권한·쿼리·알람) 위키. OKF 규칙 적용됨
+│   └── ...
+├── server-operations/            # 단일 서버 운영(업데이트·데이터 보존·상태 확인·알람) 위키. OKF 규칙 적용됨
+│   └── ...
+└── software-testing/             # 테스트와 CI(테스트 원리·TDD·CI가 잡는 것과 못 잡는 것) 위키. OKF 규칙 적용됨
     └── ...
 ```
 
-`meta/`, `ai-practice/`, `api-design/`, `gemini-api/`, `llm-judge/`은 같은 번들 안에서 루트 `index.md`/`log.md`를 공유하는 섹션이다. 서로 링크할 수 있다(필요할 때만).
+`meta/`, `ai-practice/`, `api-design/`, `gemini-api/`, `llm-judge/`, `aws-cloudwatch/`, `server-operations/`, `software-testing/`는 같은 번들 안에서 루트 `index.md`/`log.md`를 공유하는 섹션이다. 서로 링크할 수 있다(필요할 때만).
 
 # 파일 규칙 (OKF 준수)
 
@@ -55,7 +61,7 @@ llm-ax-wiki/                    # vault root = OKF bundle root
 ## Ingest (소스 반영)
 1. 원본을 `raw/` 아래 알맞은 경로에 원문 그대로 저장한다.
 2. 소스를 읽고 핵심을 사용자와 논의한다.
-3. 관련 concept 페이지를 만들거나 갱신한다(`meta/*.md`, `ai-practice/*.md`, `api-design/*.md`, `gemini-api/*.md`, `llm-judge/*.md`).
+3. 관련 concept 페이지를 만들거나 갱신한다(`meta/*.md`, `ai-practice/*.md`, `api-design/*.md`, `gemini-api/*.md`, `llm-judge/*.md`, `aws-cloudwatch/*.md`, `server-operations/*.md`, `software-testing/*.md`).
 4. 관련된 다른 페이지들의 교차 링크를 갱신한다.
 5. 루트 `index.md`를 갱신한다(새 페이지 추가/설명 수정).
 6. 루트 `log.md`에 `## YYYY-MM-DD` 아래 항목을 추가한다. 리드 워드는 `**Ingest**`, `**Update**`, `**Creation**`, `**Deprecation**` 등.
