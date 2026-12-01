@@ -208,6 +208,8 @@ Location: /v1/jobs/job_001
 
 Job API에는 상태, 결과, 오류, 보관 기간, 취소 가능 여부, 폴링 간격, 중복 요청 처리 방식을 함께 정한다.
 
+이 Job을 서버 내부에서 어떤 큐 기술(인메모리, PostgreSQL, Redis, SQS)로 적재·소비할지는 별개의 구현 선택이다. [비동기 작업 큐 선택 기준](async-job-queue-selection.md)에서 다룬다.
+
 * [RFC 9110: 202 Accepted](https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.3)
 * [Google AIP-151: Long-running operations](https://google.aip.dev/151)
 
