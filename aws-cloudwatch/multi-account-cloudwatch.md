@@ -13,7 +13,7 @@ timestamp: '2026-11-24T00:00:00+09:00'
 
 # 여러 계정의 CloudWatch: 계정마다 따로 있는 창고와 하나로 보기
 
-> [AWS CloudWatch 관찰성](/aws-cloudwatch/overview.md)의 보충 페이지. [AWS IAM 기초](/aws-cloudwatch/aws-iam-basics.md)의 "기록과 청구는 출입증 주인의 계정으로 간다"를 CloudWatch에 적용한 것이다. 예시는 [도입 사례](/aws-cloudwatch/cloudwatch-logs-setup-case-study.md)의 구성(서버는 계정 A, 모델은 계정 B의 Bedrock)을 쓴다.
+> [AWS CloudWatch 관찰성](/aws-cloudwatch/overview.md)의 보충 페이지. [AWS IAM 기초](/aws-basics/aws-iam-basics.md)의 "기록과 청구는 출입증 주인의 계정으로 간다"를 CloudWatch에 적용한 것이다. 예시는 [도입 사례](/aws-cloudwatch/cloudwatch-logs-setup-case-study.md)의 구성(서버는 계정 A, 모델은 계정 B의 Bedrock)을 쓴다.
 
 ## 1. CloudWatch는 하나가 아니다
 

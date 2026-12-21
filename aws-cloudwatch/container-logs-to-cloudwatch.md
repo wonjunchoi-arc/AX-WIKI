@@ -13,7 +13,7 @@ timestamp: '2026-11-23T00:00:00+09:00'
 
 # 컨테이너 로그를 CloudWatch Logs로 보내기
 
-> [AWS CloudWatch 관찰성](/aws-cloudwatch/overview.md) 1단원. 권한 쪽 배경은 [AWS IAM 기초](/aws-cloudwatch/aws-iam-basics.md)와 [EC2 role과 IMDS](/aws-cloudwatch/ec2-instance-role-and-imds.md)를 본다.
+> [AWS CloudWatch 관찰성](/aws-cloudwatch/overview.md) 1단원. 권한 쪽 배경은 [AWS IAM 기초](/aws-basics/aws-iam-basics.md)와 [EC2 role과 IMDS](/aws-cloudwatch/ec2-instance-role-and-imds.md)를 본다.
 
 ## 1. 앱은 파일에 쓰지 않는다: stdout과 stderr
 

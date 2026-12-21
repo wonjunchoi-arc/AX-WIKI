@@ -160,7 +160,7 @@ timestamp: '2026-11-24T00:00:00+09:00'
 
 ### Q26. 2번은 직접 테스트해 보자
 **결과**: 내 user로 `logs:DescribeLogGroups`, `iam:SimulatePrincipalPolicy`, 서버 role 정책 보기가 **모두 거부**됐다. 에러 문구는 `no identity-based policy allows ...`였다.
-**읽는 법**: [세 층](/aws-cloudwatch/aws-iam-basics.md) 중 SCP나 permission boundary가 막은 게 아니다. **내 신원에 그 권한을 준 정책이 아예 없다**는 뜻이고, 관리자가 정책 하나를 붙이면 풀리는 유형이다. 만들기 동작은 성공하면 실제로 리소스가 생기므로 시험하지 않았다.
+**읽는 법**: [세 층](/aws-basics/aws-iam-basics.md) 중 SCP나 permission boundary가 막은 게 아니다. **내 신원에 그 권한을 준 정책이 아예 없다**는 뜻이고, 관리자가 정책 하나를 붙이면 풀리는 유형이다. 만들기 동작은 성공하면 실제로 리소스가 생기므로 시험하지 않았다.
 **덤으로 알게 된 것**: 내 권한을 내가 볼 수 없다. 이후 스스로 진단하려면 `iam:SimulatePrincipalPolicy`(자기 대상)와 서버 role 정책 읽기를 요청해 두면 좋다. 서버 role 쪽은 서버 안에서 `create-log-stream`을 시도해 결과로 가린다. `AccessDenied`면 권한이 없고, `ResourceNotFound`면 권한은 있는데 group이 없는 것이다.
 
 ### Q27. 결국 EC2 서버의 로그를 작성하고 확인할 수 있는 권한을 요청하는 거지?

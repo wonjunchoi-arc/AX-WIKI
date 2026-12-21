@@ -13,7 +13,7 @@ timestamp: '2026-11-23T00:00:00+09:00'
 
 # EC2 role과 IMDS, 그리고 서버 보안
 
-> 배경: [AWS IAM 기초](/aws-cloudwatch/aws-iam-basics.md). 이 페이지는 "서버 안의 프로그램이 role의 권한을 **실제로 어떻게 손에 넣는가**"를 다룬다.
+> 배경: [AWS IAM 기초](/aws-basics/aws-iam-basics.md). 이 페이지는 "서버 안의 프로그램이 role의 권한을 **실제로 어떻게 손에 넣는가**"를 다룬다.
 
 ## 1. 호스트, 컨테이너, dockerd
 

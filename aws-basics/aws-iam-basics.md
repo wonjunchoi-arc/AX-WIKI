@@ -12,7 +12,9 @@ timestamp: '2026-11-23T00:00:00+09:00'
 
 # AWS IAM 기초: 계정·user·role·정책
 
-> [AWS CloudWatch 관찰성](/aws-cloudwatch/overview.md) 1단원의 배경지식. "서버가 CloudWatch에 로그를 넣으려면 권한이 필요하다"는 말을 정확히 이해하기 위한 페이지다.
+> [AWS 기초](/aws-basics/overview.md) 1단원(IAM)의 출발점. 처음에는 [AWS CloudWatch 관찰성](/aws-cloudwatch/overview.md) 1단원의 배경지식으로, "서버가 CloudWatch에 로그를 넣으려면 권한이 필요하다"는 말을 정확히 이해하려고 정리했다.
+>
+> Policy·Group·Role이 각각 왜 있는지와 셋의 비교표는 [IAM Policy·Group·Role: 셋이 각각 왜 있나](/aws-basics/iam-policy-group-role.md)에 따로 정리했다.
 
 ## 1. AWS를 부르려면 "누구인지" 증명해야 한다
 
@@ -56,6 +58,7 @@ arn:aws:logs:ap-northeast-2:111111111111:log-group:/my-service-test/app-a
 
 * "B 계정은 Bedrock을 쓸 수 있다"는 말은 **계정 층** 이야기다. 그 계정 안의 아무나 호출할 수 있다는 뜻이 아니다. 실제로 호출할 수 있는 것은 정책에 Bedrock 호출이 적힌 **특정 user·role**이다.
 * **AWS Organizations**는 관리 계정(본사)이 하위 계정을 만들고 묶어서 관리하는 기능이다. 본사가 SCP로 "서울 리전 밖 금지" 같은 상한을 걸 수 있다. 하지만 SCP가 허용한다고 권한이 생기지는 않는다. 정책에도 있어야 한다.
+* SCP와 IAM policy의 교집합, 앱 사용자 권한과의 구분은 [AWS 권한의 층](/aws-basics/iam-permission-layers.md)에 자세히 있다.
 
 ### 정책(policy)이 붙는 곳
 

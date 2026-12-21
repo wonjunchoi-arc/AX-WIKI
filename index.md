@@ -41,7 +41,6 @@ LLM 서비스의 호출 기록(토큰·지연·비용·실패)을 Langfuse·Phoe
 * [AWS CloudWatch 관찰성](aws-cloudwatch/overview.md) - 이 섹션의 범위, Phoenix 기능과 CloudWatch 기능 대응표, 학습 순서.
 * [CloudWatch 학습 Q&A: 막혔던 질문과 답](aws-cloudwatch/learner-questions.md) - 공부하며 던진 질문 33개와 막힌 지점(오개념·빠진 전제), 풀어 준 설명.
 * [컨테이너 로그를 CloudWatch Logs로 보내기](aws-cloudwatch/container-logs-to-cloudwatch.md) - stdout/stderr, Docker logging driver(json-file vs awslogs), log group·stream·event, 보관 기간, non-blocking 모드.
-* [AWS IAM 기초: 계정·user·role·정책](aws-cloudwatch/aws-iam-basics.md) - 권한은 계정이 아니라 IAM 신원에 붙는다, SCP·계정·신원의 세 층, AssumeRole과 계정 간 이동.
 * [EC2 role과 IMDS, 그리고 서버 보안](aws-cloudwatch/ec2-instance-role-and-imds.md) - instance profile, IMDS로 출입증 받기, 서버에서 코드가 돌면 role이 된다는 위험과 네 겹의 방어.
 * [Python 구조화 로그: JSON 한 줄과 문맥 전달](aws-cloudwatch/structured-logging-python.md) - logging 네 부품, JSON formatter, ContextVar·Filter로 job 문맥 자동 부착.
 * [LLM 호출 로그 설계: 필드·비용·원문 기록 범위](aws-cloudwatch/llm-call-log-design.md) - 한 호출 = 한 줄, 필드 원칙, 비용 계산 시점, 원문을 남길 때의 이득과 위험.
@@ -66,6 +65,15 @@ LLM 서비스의 호출 기록(토큰·지연·비용·실패)을 Langfuse·Phoe
 
 * [테스트와 CI](software-testing/overview.md) - 이 섹션의 범위, 페이지 목록, 앞으로 채울 주제.
 * [테스트와 CI: 실제 코드를 어떻게 검사하나](software-testing/tests-and-ci.md) - 실제 코드를 import해 기대값과 비교, 준비→실행→확인, 대역을 쓰는 이유, TDD는 순서, 규칙의 양쪽과 단어별 테스트, 결과 대신 과정 세기, CI가 로컬과 다른 세 가지(깨끗한 환경·합친 결과·빠짐없는 실행), CI가 잡으려면 필요한 두 조건, 커버리지.
+
+# AWS 기초 (aws-basics/)
+AWS의 기본 구성 요소(권한, 컴퓨팅, 네트워크)를 단원 순서대로 정리. CloudWatch 로그 권한을 공부하며 시작한 IAM 페이지도 여기로 모았다.
+
+* [AWS 기초](aws-basics/overview.md) - 이 섹션의 범위, 학습 순서(IAM → 컴퓨팅 → VPC), 페이지 목록.
+* [AWS IAM 기초: 계정·user·role·정책](aws-basics/aws-iam-basics.md) - 권한은 계정이 아니라 IAM 신원에 붙는다, SCP·계정·신원의 세 층, AssumeRole과 계정 간 이동.
+* [IAM Policy·Group·Role: 셋이 각각 왜 있나](aws-basics/iam-policy-group-role.md) - Policy는 권한 규칙, Group은 user 묶음, Role은 필요할 때 맡는 신원. role을 맡으면 권한이 더해지지 않고 바뀐다, 비교표와 한 장 그림.
+* [AWS 권한의 층: SCP부터 앱 사용자까지](aws-basics/iam-permission-layers.md) - SCP는 상한선(SCP ∩ IAM policy), Management 계정 예외, 앱의 IAM role과 앱 사용자 권한은 별개, 조직→계정→IAM→앱→사용자 층.
+* [AWS 컴퓨팅 기초: EC2 구성·생명주기·선택·비용](aws-basics/ec2-compute-basics.md) - AMI·인스턴스 타입·EBS·ENI·IAM role, Stop·Terminate 때 RAM·EBS 데이터와 비용, 인스턴스 계열, On-Demand·Savings Plans·RI·Spot, EC2·Fargate·Lambda의 관리 책임.
 * [테스트와 CI 학습 Q&A](software-testing/learner-questions.md) - 질문 15개와 막힌 지점(테스트는 실제 코드를 따라 바뀐다, CI는 실제 서버와 같은 환경이다, 함수가 돌면 통과한다, 삭제 테스트는 지워졌는지만 보면 된다).
 
 # AI 시대 문제 해결 방법론 (ai-practice/)

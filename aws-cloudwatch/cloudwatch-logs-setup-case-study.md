@@ -13,7 +13,7 @@ timestamp: '2026-11-24T00:00:00+09:00'
 
 # CloudWatch Logs 도입 사례: 한 EC2의 두 LLM 서비스
 
-> 일반 원리는 [컨테이너 로그를 CloudWatch Logs로 보내기](/aws-cloudwatch/container-logs-to-cloudwatch.md), [AWS IAM 기초](/aws-cloudwatch/aws-iam-basics.md), [EC2 role과 IMDS](/aws-cloudwatch/ec2-instance-role-and-imds.md)에 있다. 이 페이지는 그 원리를 실제 구성에 적용한 **초안**이며, 2026-11-24 기준 아직 적용 전이다. 계정 ID·role 이름 등 식별 정보는 일반화했다.
+> 일반 원리는 [컨테이너 로그를 CloudWatch Logs로 보내기](/aws-cloudwatch/container-logs-to-cloudwatch.md), [AWS IAM 기초](/aws-basics/aws-iam-basics.md), [EC2 role과 IMDS](/aws-cloudwatch/ec2-instance-role-and-imds.md)에 있다. 이 페이지는 그 원리를 실제 구성에 적용한 **초안**이며, 2026-11-24 기준 아직 적용 전이다. 계정 ID·role 이름 등 식별 정보는 일반화했다.
 
 ## 배경
 

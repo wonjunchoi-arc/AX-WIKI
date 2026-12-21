@@ -79,7 +79,7 @@ span 안에는 **span event**(그 시점의 메모, 예외 기록)를 붙일 수
 1. **자동 계측과 원문**: LLM 자동 계측은 프롬프트·응답 원문을 다룰 수 있다. 원문을 남기지 않기로 했다면 꺼져 있는지 확인한다([원문 기록 범위](/aws-cloudwatch/llm-call-log-design.md)).
 2. **자동 계측 대상**: AWS 자동 계측은 주로 boto3 경유 Bedrock 호출을 잡는다. 다른 SDK(예: anthropic SDK)로 부르면 LLM span으로 안 잡힐 수 있으므로, 호출 경계에서 **직접 span**을 만든다. 로그의 `llm_call`을 찍는 자리와 같다.
 3. **작업 큐를 건너는 문맥**: API가 job을 DB 큐에 넣고 worker가 꺼내는 구조라면, HTTP 헤더처럼 자동으로 이어지지 않는다. job 행에 `traceparent`를 저장하고 worker가 꺼내 이어야 한다.
-4. **보내는 자격 증명**: span은 **앱이** 보내므로 앱 프로세스의 AWS 자격 증명을 쓴다. 컨테이너가 다른 계정 role로 갈아타는 프로필(예: 모델 호출용)을 기본으로 쓰면 span이 엉뚱한 계정으로 가거나 거부된다. span 전송에는 서버 role을 쓰도록 따로 설정한다([IAM 기초](/aws-cloudwatch/aws-iam-basics.md)의 "출입증 주인의 계정에 쌓인다").
+4. **보내는 자격 증명**: span은 **앱이** 보내므로 앱 프로세스의 AWS 자격 증명을 쓴다. 컨테이너가 다른 계정 role로 갈아타는 프로필(예: 모델 호출용)을 기본으로 쓰면 span이 엉뚱한 계정으로 가거나 거부된다. span 전송에는 서버 role을 쓰도록 따로 설정한다([IAM 기초](/aws-basics/aws-iam-basics.md)의 "출입증 주인의 계정에 쌓인다").
 
 ## 언제 더하나
 

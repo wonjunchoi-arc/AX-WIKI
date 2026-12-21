@@ -45,7 +45,7 @@ Phoenix에서 하던 일의 대부분은 "구조화 로그 + Logs Insights"로 �
 
 * [CloudWatch 학습 Q&A: 막혔던 질문과 답](/aws-cloudwatch/learner-questions.md) - 공부하며 던진 질문 33개를 순서대로, 막힌 지점(오개념·빠진 전제)과 풀어 준 설명과 함께.
 * [컨테이너 로그를 CloudWatch Logs로 보내기](/aws-cloudwatch/container-logs-to-cloudwatch.md) - stdout/stderr, Docker logging driver(json-file vs awslogs), log group·stream·event, 보관 기간, non-blocking 모드.
-* [AWS IAM 기초: 계정·user·role·정책](/aws-cloudwatch/aws-iam-basics.md) - 권한이 붙는 곳(계정이 아니라 IAM 신원), Organizations·SCP·계정·신원의 세 층, AssumeRole과 계정 간 이동.
+* IAM 권한(계정·user·role·정책, Policy·Group·Role, SCP와 앱 권한)은 [AWS 기초](/aws-basics/overview.md) 섹션 1단원으로 옮겼다. 시작은 [AWS IAM 기초](/aws-basics/aws-iam-basics.md).
 * [EC2 role과 IMDS, 그리고 서버 보안](/aws-cloudwatch/ec2-instance-role-and-imds.md) - 서버가 role 출입증을 받는 방법(IMDS), 서버에서 코드가 돌면 role이 된다는 점, 네 겹의 방어.
 * [Python 구조화 로그: JSON 한 줄과 문맥 전달](/aws-cloudwatch/structured-logging-python.md) - logger·LogRecord·handler·formatter, JSON formatter, ContextVar와 handler Filter로 동시 실행 job의 문맥을 모든 로그에 붙이기.
 * [LLM 호출 로그 설계: 필드·비용·원문 기록 범위](/aws-cloudwatch/llm-call-log-design.md) - 한 호출 = 한 줄 원칙, `llm_call` 필드, 비용 계산 시점, 원문을 남길 때의 이득과 위험.
