@@ -81,3 +81,5 @@ AI 에이전트를 지휘해 문제를 해결하는 인재들의 워크플로우
 
 * [AI 시대 문제 해결 방법론 개요](ai-practice/overview.md) - 이 섹션의 범위와 이 위키(LLM Wiki 패턴)와의 관계.
 * [Orchestrator & Judge 프레임워크](ai-practice/orchestrator-judge-framework.md) - Worker에서 Orchestrator & Judge로 전환하는 4단계(문제 정의→맥락 주입→검증 우선 구축→구조화·지휘) 프레임워크. '실밸개발자' AX 해커톤 사례 기반.
+* [AI 네이티브 개발: 목표와 검증, 그리고 그것만으로 부족한 다섯 가지](ai-practice/ai-native-development-guide.md) - 목표와 검증을 지켜도 나는 사고 다섯 가지(경계, 검증의 독립성, 구조 유지, 설정의 수명, 사람의 이해)와 막는 방법, 근거의 강도, 하지 않기로 한 것.
+* [AI 네이티브 개발 학습 Q&A](ai-practice/learner-questions.md) - 질문 14개와 막힌 지점(CI와 차단 규칙의 차이, 다른 AI를 쓰는 법, 우산 규칙과 소화기 규칙).
