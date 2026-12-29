@@ -68,3 +68,6 @@
 * **Ingest**: 사용자가 가져온 개발 가이드를 공식 문서·연구와 대조해 함께 고친 v0.3을 [/raw/ai-practice/ai-native-development-guide-v0.3-2026-12.md](/raw/ai-practice/ai-native-development-guide-v0.3-2026-12.md)로 저장했다. `ai-practice/`에 [AI 네이티브 개발](/ai-practice/ai-native-development-guide.md)(Guide: 목표·검증을 통과해도 나는 사고 다섯 가지와 막는 방법, 근거의 강도, 하지 않기로 한 것)을 작성했다. 차단 규칙 시험과 구조 점검 결과는 직접 돌려 본 값이고, 점검한 저장소 이름은 넣지 않았다.
 * **Creation**: 공부하며 나온 질문 14개를 막힌 지점과 풀어 준 예시, 스스로 낸 답과 함께 [AI 네이티브 개발 학습 Q&A](/ai-practice/learner-questions.md)(FAQ)로 정리했다.
 * **Update**: [ai-practice 개요](/ai-practice/overview.md)와 루트 [index.md](/index.md)의 페이지 목록에 새 페이지 2개를 추가했다.
+
+## 2026-12-29
+* **Update**: [AI 네이티브 개발](/ai-practice/ai-native-development-guide.md)의 "기본: 목표와 검증"을 몇 줄 요약에서 본문으로 넓혔다(목표에 적을 것, 상황을 떠올리는 다섯 질문, 보고의 세 판정, 부품·연결·실제 사용 중 고르는 법, 일부러 고장 내 보기, 기준은 AI 혼자 못 바꾸는 문서에 둔다). AI가 쓴 글의 검증은 논문을 더 읽고 채우기로 하고 남겨 뒀다. [학습 Q&A](/ai-practice/learner-questions.md)에 Q15~Q24를 추가하고, [개요](/ai-practice/overview.md)와 루트 [index.md](/index.md)의 설명을 맞췄다.

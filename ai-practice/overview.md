@@ -16,8 +16,8 @@ timestamp: '2026-07-21T00:00:00+09:00'
 
 # 페이지 목록
 * [Orchestrator & Judge 프레임워크 — AI 시대 문제 해결 4단계](orchestrator-judge-framework.md) - '실밸개발자' AX 해커톤 사례 기반, Worker에서 Orchestrator & Judge로 전환하는 4단계(문제 정의→맥락 주입→검증 우선 구축→구조화·지휘) 프레임워크.
-* [AI 네이티브 개발: 목표와 검증, 그리고 그것만으로 부족한 다섯 가지](ai-native-development-guide.md) - AI에게 개발을 맡길 때 목표·검증을 통과해도 생기는 사고(경계, 검증의 독립성, 구조 유지, 설정의 수명, 사람의 이해)와 막는 방법.
-* [AI 네이티브 개발 학습 Q&A](learner-questions.md) - 공부하며 던진 질문 14개와 막힌 지점.
+* [AI 네이티브 개발: 목표와 검증, 그리고 그것만으로 부족한 다섯 가지](ai-native-development-guide.md) - AI에게 개발을 맡길 때 목표와 검증을 적는 법, 그 둘을 통과해도 생기는 사고(경계, 검증의 독립성, 구조 유지, 설정의 수명, 사람의 이해)와 막는 방법.
+* [AI 네이티브 개발 학습 Q&A](learner-questions.md) - 공부하며 던진 질문 24개와 막힌 지점.
 
 # 이 위키와의 관계
 이 섹션에서 다루는 원칙 중 일부(맥락을 먼저 쌓고, 검증 기준을 먼저 설계하고, 세션 간 핸드오프로 오염을 막는 것)는 이 위키 자체를 운영하는 [LLM Wiki 패턴](/meta/llm-wiki-pattern.md)의 Ingest/Query/Lint 워크플로우와 같은 방향을 가리킨다. 자세한 대응 관계는 [Orchestrator & Judge 프레임워크](orchestrator-judge-framework.md)의 "이 위키와의 연결" 섹션 참고.
